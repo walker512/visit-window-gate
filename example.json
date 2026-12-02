@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "timezone": "America/New_York",
+  "verified_at": "2026-12-01T12:00-05:00",
+  "valid_until": "2026-12-07T00:00-05:00",
+  "source": "Fictitious Clock Museum notice A",
+  "weekly": {
+    "mon": [],
+    "tue": [{"open": "09:00", "last_entry": "16:00", "close": "17:00"}],
+    "wed": [{"open": "09:00", "last_entry": "16:00", "close": "17:00"}],
+    "thu": [{"open": "09:00", "last_entry": "16:00", "close": "17:00"}],
+    "fri": [{"open": "09:00", "last_entry": "16:00", "close": "17:00"}],
+    "sat": null,
+    "sun": []
+  },
+  "exceptions": {
+    "2026-12-02": {
+      "source": "Fictitious Clock Museum one-day early close B",
+      "windows": [{"open": "09:00", "last_entry": "14:00", "close": "15:00"}]
+    },
+    "2026-12-03": {"source": "Fictitious Clock Museum cancellation C", "windows": []}
+  }
+}
